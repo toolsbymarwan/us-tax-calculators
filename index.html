@@ -1,0 +1,283 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US Tax Calculators | Free Tax Estimation Tools</title>
+<meta name="description" content="Explore free US tax calculation tools, estimate effective tax rates and understand federal and state income taxes.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolsbymarwan.github.io/us-tax-calculators/">
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#f8fafc;
+color:#102B46;
+line-height:1.7;
+}
+.container{
+max-width:1100px;
+margin:auto;
+padding:24px;
+}
+header{
+background:#102B46;
+color:white;
+padding:18px 0;
+}
+header .container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+padding-top:0;
+padding-bottom:0;
+}
+.brand{
+font-size:23px;
+font-weight:700;
+color:white;
+text-decoration:none;
+}
+header a{color:white}
+.hero{
+background:linear-gradient(120deg,#fff,#eaf8ef);
+text-align:center;
+padding:65px 20px;
+}
+h1{
+font-size:clamp(32px,5vw,48px);
+line-height:1.2;
+margin:0 0 20px;
+}
+h2{
+font-size:30px;
+line-height:1.3;
+}
+.hero p{
+max-width:720px;
+margin:0 auto 25px;
+color:#526477;
+font-size:18px;
+}
+.btn{
+display:inline-block;
+background:#15803D;
+color:white;
+padding:13px 24px;
+border:0;
+border-radius:8px;
+font-size:16px;
+font-weight:600;
+text-decoration:none;
+cursor:pointer;
+}
+.btn:hover{background:#166534}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+.card{
+background:white;
+border:1px solid #e2e8f0;
+border-radius:12px;
+padding:25px;
+box-shadow:0 4px 15px rgba(16,43,70,.05);
+}
+.card h3{margin-top:0}
+.card p{color:#526477}
+.card a{
+color:#15803D;
+font-weight:600;
+}
+.calculator{
+max-width:650px;
+margin:30px auto;
+}
+label{
+display:block;
+font-weight:600;
+margin:15px 0 6px;
+}
+input{
+width:100%;
+padding:14px;
+border:1px solid #cbd5e1;
+border-radius:8px;
+font-size:17px;
+}
+input:focus{
+outline:2px solid #16A34A;
+}
+.result{
+background:#edf8f0;
+padding:20px;
+margin-top:20px;
+border-radius:8px;
+font-size:18px;
+overflow-wrap:anywhere;
+}
+article{
+background:white;
+border:1px solid #e2e8f0;
+padding:28px;
+border-radius:12px;
+margin:30px 0;
+}
+article a{color:#15803D}
+footer{
+background:#102B46;
+color:white;
+text-align:center;
+padding:30px 20px;
+}
+footer a{color:#bbf7d0}
+small{color:#526477}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<a class="brand" href="./">US Tax Calculators</a>
+<a href="https://ustaxcalculators.net/">Official Website</a>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<h1>Free US Tax Calculation Tools</h1>
+<p>Understand your income taxes, effective tax rates and estimated tax obligations with practical calculation resources.</p>
+<a class="btn" href="#tax-tools">Explore Tax Calculators</a>
+</section>
+
+<section class="container" id="tax-tools">
+
+<h2>Explore US Tax Calculators</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Income Tax Calculator</h3>
+<p>Estimate your annual income tax based on your earnings and financial circumstances.</p>
+<a href="https://ustaxcalculators.net/income-tax-calculator/">Calculate Income Tax &rarr;</a>
+</div>
+
+<div class="card">
+<h3>Federal Income Tax Calculator</h3>
+<p>Understand how federal tax brackets and deductions affect your estimated taxes.</p>
+<a href="https://ustaxcalculators.net/federal-income-tax-calculator/">Calculate Federal Tax &rarr;</a>
+</div>
+
+<div class="card">
+<h3>State Income Tax Calculator</h3>
+<p>Explore state income tax estimates and understand differences between US states.</p>
+<a href="https://ustaxcalculators.net/state-income-tax-calculator/">Calculate State Tax &rarr;</a>
+</div>
+
+</div>
+
+<div class="card calculator">
+
+<h2>Effective Tax Rate Calculator</h2>
+
+<p>Enter your annual gross income and total annual income tax liability to calculate your effective tax rate.</p>
+
+<form id="taxForm">
+
+<label for="income">Annual Gross Income ($)</label>
+<input type="number" id="income" placeholder="80000" min="0.01" step="0.01" required>
+
+<label for="tax">Annual Income Tax Liability ($)</label>
+<input type="number" id="tax" placeholder="12000" min="0" step="0.01" required>
+
+<br><br>
+
+<button class="btn" type="submit">Calculate Effective Tax Rate</button>
+
+</form>
+
+<div class="result" id="result" role="status" aria-live="polite">
+Your result will appear here.
+</div>
+
+<p><small>This tool calculates your effective rate from a known tax liability. It does not independently estimate your tax liability.</small></p>
+
+</div>
+
+<article>
+
+<h2>How Is Income Tax Calculated in the United States?</h2>
+
+<p>Federal income tax generally follows a progressive tax system. Different portions of taxable income are subject to different tax rates depending on the applicable tax year and filing status.</p>
+
+<p>Taxable income is determined after eligible adjustments and deductions. Tax credits may reduce the final tax liability.</p>
+
+<p>Using an online <a href="https://ustaxcalculators.net/income-tax-calculator/">income tax calculator</a> can help taxpayers estimate their annual tax obligations before filing.</p>
+
+<h2>Understanding State Income Taxes</h2>
+
+<p>State income tax rules vary across the United States. Some states use progressive tax brackets, others apply flat rates, and some do not impose a general individual income tax on wages.</p>
+
+<p>Our <a href="https://ustaxcalculators.net/state-income-tax-calculator/">state income tax calculation resources</a> help explain these differences.</p>
+
+<h2>Marginal vs. Effective Tax Rates</h2>
+
+<p>The marginal tax rate generally represents the rate applied to your next dollar of ordinary taxable income. The effective tax rate represents the average percentage of income paid in taxes.</p>
+
+<p>For example, an annual gross income of $80,000 and an income tax liability of $12,000 produce an effective tax rate of 15% relative to gross income.</p>
+
+<h2>Official Tax Resources</h2>
+
+<p>For official tax information, visit the <a href="https://www.irs.gov/">Internal Revenue Service</a> or use the <a href="https://www.irs.gov/individuals/tax-withholding-estimator">IRS Tax Withholding Estimator</a>.</p>
+
+<h2>About This Project</h2>
+
+<p>This independent educational project is maintained by the creator of <a href="https://ustaxcalculators.net/">USTaxCalculators.net</a> to make US tax calculations easier to understand.</p>
+
+<p>All calculations are intended for informational purposes and should not replace professional tax advice.</p>
+
+</article>
+
+</section>
+
+</main>
+
+<footer>
+<p>A project by <a href="https://ustaxcalculators.net/">US Tax Calculators</a></p>
+<p>Independent educational resource. Not affiliated with the IRS.</p>
+<a href="https://github.com/toolsbymarwan/us-tax-calculators">GitHub Repository</a>
+</footer>
+
+<script>
+document.getElementById("taxForm").addEventListener("submit",function(event){
+event.preventDefault();
+
+const income = Number(document.getElementById("income").value);
+const tax = Number(document.getElementById("tax").value);
+const result = document.getElementById("result");
+
+if(!Number.isFinite(income) || !Number.isFinite(tax) || income <= 0 || tax < 0){
+result.textContent = "Please enter valid income and tax amounts.";
+return;
+}
+
+const rate = (tax / income) * 100;
+
+if(!Number.isFinite(rate)){
+result.textContent = "Please enter amounts within a reasonable range.";
+return;
+}
+
+result.textContent = "Your effective tax rate is " + rate.toFixed(2) + "%.";
+});
+</script>
+
+</body>
+</html>
